@@ -1,7 +1,6 @@
 ultralytics>=8.3
 numpy
 pillow
-rasterio
-shapely
 pyyaml
 tqdm
+pytest

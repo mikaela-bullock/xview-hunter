@@ -35,7 +35,20 @@ pip install -r requirements.txt
 
 Download xView (free registration) and place it as described in `data/README.md`.
 
-_Pipeline commands to be added._
+### Data pipeline
+
+```bash
+# 1. Check the download (add --allow-subset if you only downloaded some images)
+python scripts/check_download.py
+
+# 2. Explore the labels: prints a table, writes data/processed/stats/*.csv
+python scripts/label_stats.py
+
+# 3. Cut 640 px tiles with 20% overlap and write YOLO labels + manifest.csv
+python scripts/make_tiles.py            # add --limit 20 for a quick trial run
+```
+
+Run the tests with `pytest tests`.
 
 ## Repo layout
 
