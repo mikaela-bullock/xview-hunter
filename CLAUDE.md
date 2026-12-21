@@ -47,4 +47,4 @@ Full plan: https://claude.ai/artifact/KnutUkuSXSGrNVbQ5yA1B7
 - Data lives in `data/raw/` (manual download) and `data/processed/` (generated).
 - Class choices and xView id mapping: `configs/classes.yaml` (merging subclasses
   is the author's decision).
-- Tile file names carry the source image id, e.g. `1036_r0_c640.png`.
+- Tile file names carry the source image id, e.g. `1036_x640_y0.jpg` (x, y = top-left pixel in the source image).
