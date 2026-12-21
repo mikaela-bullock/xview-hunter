@@ -1,0 +1,17 @@
+# Data and outputs never go in git (xView is large and its license bars redistribution)
+data/*
+!data/README.md
+runs/
+*.pt
+*.onnx
+*.tif
+*.tiff
+*.zip
+*.tgz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env

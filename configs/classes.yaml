@@ -1,0 +1,11 @@
+# Which xView classes to use and their YOLO ids. Read by the label conversion script.
+# xView type_id -> class name. YOLO ids follow the list order (0, 1, 2).
+#
+# OPEN QUESTION for the author: xView labels most aircraft and ships with
+# subclasses (e.g. 12 Small Aircraft, 13 Cargo Plane; 41 Motorboat, 51 Container
+# Ship), so the parent ids alone are sparse. Decide whether to merge subclasses
+# into each parent class after exploring class counts.
+classes:
+  - {name: small_car,           xview_ids: [18]}
+  - {name: fixed_wing_aircraft, xview_ids: [11]}
+  - {name: maritime_vessel,     xview_ids: [40]}
